@@ -134,17 +134,4 @@ Um formato padronizado permite que o frontend identifique automaticamente o tipo
 
 Este projeto utiliza armazenamento em memória para manter o exemplo simples e focado na atividade. Portanto, os usuários cadastrados são perdidos quando o servidor é reiniciado. Em um projeto de produção, os dados devem ser persistidos em um banco de dados e as regras de unicidade também devem ser garantidas nele.
 
-## Publicação no GitHub
 
-Crie um repositório público chamado `api-usuarios` no GitHub e execute:
-
-```bash
-git init
-git add .
-git commit -m "feat: API com validacao e tratamento global de erros"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/api-usuarios.git
-git push -u origin main
-```
-
-Depois, substitua `SEU-USUARIO` pelo seu nome de usuário do GitHub e inclua o link real do repositório na entrega.
