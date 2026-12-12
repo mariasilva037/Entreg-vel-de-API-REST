@@ -114,15 +114,7 @@ Metadados previsíveis, como `totalItems`, `itemsPerPage`, `currentPage` e `tota
 
 Os dados deste projeto são fictícios e ficam em memória. Eles são reiniciados quando o servidor é reiniciado. A paginação usa `slice()` para simular o comportamento de `LIMIT` e `OFFSET`; em produção, filtros, ordenação e paginação devem ser executados diretamente no banco de dados. Para grandes volumes e páginas muito altas, considere cursor pagination.
 
-## Publicação no GitHub
 
-Crie um repositório público chamado `api-produtos-paginacao` e execute na pasta do projeto:
-
-```bash
-git init
-git add .
-git commit -m "feat: adicionar paginação filtros e ordenação"
-git branch -M main
 git remote add origin https://github.com/SEU-USUARIO/api-produtos-paginacao.git
 git push -u origin main
 ```
